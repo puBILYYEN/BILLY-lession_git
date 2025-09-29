@@ -1,2 +1,2 @@
 # README.md
-following is the instruction of the project12345
+following is the instruction of the project
